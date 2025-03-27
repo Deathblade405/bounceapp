@@ -1,0 +1,15 @@
+export enum E_Routes {
+  Attendance = '/Attendance',
+  Logs = '/logs',
+  registrationHome = '/registration/home',
+  registrationUser = '/registration/user',
+  registrationScan = '/registration/scan',
+  registrationSuccess = '/registration/success',
+  scoreHome = '/score/home',
+  scoreScan = '/score/scan',
+  scoreLeaderboard = '/score/leaderboard',
+  scorePlayerInfo = '/score/player',
+  userHome = '/user/home',
+  userScan = '/user/scan',
+  userScoreCard = '/user/score',
+}

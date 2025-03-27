@@ -1,0 +1,6 @@
+export enum E_PageState {
+  REJECTED = 'REJECTED',
+  ACCEPTED = 'ACCEPTED',
+  UNKNOWN = 'UNKNOWN',
+  LOADING = 'LOADING',
+}

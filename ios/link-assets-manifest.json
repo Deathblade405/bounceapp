@@ -1,0 +1,53 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "node_modules/react-native-swiper/.editorconfig",
+      "sha1": "2837dca772d896a43ec73f06160c56a95114c642"
+    },
+    {
+      "path": "node_modules/react-native-swiper/.github/ISSUE_TEMPLATE.md",
+      "sha1": "50feda395ed14a79c640f6ac9b219e840b952ae3"
+    },
+    {
+      "path": "node_modules/react-native-swiper/.github/PULL_REQUEST_TEMPLATE.md",
+      "sha1": "1e61ba797ddec2b02f95a79c37751db45333ab1b"
+    },
+    {
+      "path": "node_modules/react-native-swiper/.prettierrc",
+      "sha1": "fe20cac8b56ff76927c15f2fefcc243f232ed83c"
+    },
+    {
+      "path": "node_modules/react-native-swiper/CHANGELOG.md",
+      "sha1": "482b6212b5526d5750309087517243dd09df2c0d"
+    },
+    {
+      "path": "node_modules/react-native-swiper/LICENSE",
+      "sha1": "957f60333c8ff05d99aa886aef60e5b9dbbe4b62"
+    },
+    {
+      "path": "node_modules/react-native-swiper/README.md",
+      "sha1": "8a7f9d81d2422fbeffde5c5ffce37c5e88c0e58d"
+    },
+    {
+      "path": "node_modules/react-native-swiper/ROADMAP.md",
+      "sha1": "a0a14fe78f98fe221803ede917f3f8293ec2fefe"
+    },
+    {
+      "path": "node_modules/react-native-swiper/index.d.ts",
+      "sha1": "98d9987f89eb0caa808258cb02cadadcdbf19720"
+    },
+    {
+      "path": "node_modules/react-native-swiper/index.js",
+      "sha1": "e51809a44fce1af3edeea109e8d390125a461e8e"
+    },
+    {
+      "path": "node_modules/react-native-swiper/index.js.flow",
+      "sha1": "7b3e9cd216907d276ccb197698a2086dcc4ba299"
+    },
+    {
+      "path": "node_modules/react-native-swiper/package.json",
+      "sha1": "c26a6aae7b3bf3776009aacd97cf6d838373faba"
+    }
+  ]
+}

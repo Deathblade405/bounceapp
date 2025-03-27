@@ -11,6 +11,18 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		98FF9C1427C34DEFBDF45EDD /* .editorconfig in Resources */ = {isa = PBXBuildFile; fileRef = F9CA5CCDDB124C899E97FB71 /* .editorconfig */; };
+		3503D6061A454A45AC027F01 /* ISSUE_TEMPLATE.md in Resources */ = {isa = PBXBuildFile; fileRef = B7156234B19E4AE7A4DE565C /* ISSUE_TEMPLATE.md */; };
+		E5F7317A67034FDF9993F8BD /* PULL_REQUEST_TEMPLATE.md in Resources */ = {isa = PBXBuildFile; fileRef = 1D14FDA61D6B4EAB980A9822 /* PULL_REQUEST_TEMPLATE.md */; };
+		4A4E18EE262A4B189B46F622 /* .prettierrc in Resources */ = {isa = PBXBuildFile; fileRef = 5C14786A72BF455D92C4B629 /* .prettierrc */; };
+		85762256210441608950EAFF /* CHANGELOG.md in Resources */ = {isa = PBXBuildFile; fileRef = 6F0439BA0C9343B2AC5CF415 /* CHANGELOG.md */; };
+		55156A5C8F604BB989A6AA46 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 1D053A3F1F4A4FAB9AFDB975 /* LICENSE */; };
+		3B6071CDEF8B42FF87A0C7E3 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 2810902BB4AF4AA29E09812F /* README.md */; };
+		369102306910438AA1FFB451 /* ROADMAP.md in Resources */ = {isa = PBXBuildFile; fileRef = 799F2A37573E4092BBE70997 /* ROADMAP.md */; };
+		F75428A2F12B44629059EDB7 /* index.d.ts in Resources */ = {isa = PBXBuildFile; fileRef = 15A804563E2B4815ABE15AA4 /* index.d.ts */; };
+		B78A9A9BF5A74CC29D4CDDF1 /* index.js in Resources */ = {isa = PBXBuildFile; fileRef = 48F96EDD05D84461BA4EE4D3 /* index.js */; };
+		1A13DCECF5E04902A3138F01 /* index.js.flow in Resources */ = {isa = PBXBuildFile; fileRef = 6DD82444737347D6BC121A91 /* index.js.flow */; };
+		100905D0EE1C4D298B88FA9B /* package.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F37CED8339C4BBF9A3AB714 /* package.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -35,6 +47,18 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = BounceApp/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = BounceApp/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F9CA5CCDDB124C899E97FB71 /* .editorconfig */ = {isa = PBXFileReference; name = ".editorconfig"; path = "../node_modules/react-native-swiper/.editorconfig"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B7156234B19E4AE7A4DE565C /* ISSUE_TEMPLATE.md */ = {isa = PBXFileReference; name = "ISSUE_TEMPLATE.md"; path = "../node_modules/react-native-swiper/.github/ISSUE_TEMPLATE.md"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1D14FDA61D6B4EAB980A9822 /* PULL_REQUEST_TEMPLATE.md */ = {isa = PBXFileReference; name = "PULL_REQUEST_TEMPLATE.md"; path = "../node_modules/react-native-swiper/.github/PULL_REQUEST_TEMPLATE.md"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5C14786A72BF455D92C4B629 /* .prettierrc */ = {isa = PBXFileReference; name = ".prettierrc"; path = "../node_modules/react-native-swiper/.prettierrc"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6F0439BA0C9343B2AC5CF415 /* CHANGELOG.md */ = {isa = PBXFileReference; name = "CHANGELOG.md"; path = "../node_modules/react-native-swiper/CHANGELOG.md"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1D053A3F1F4A4FAB9AFDB975 /* LICENSE */ = {isa = PBXFileReference; name = "LICENSE"; path = "../node_modules/react-native-swiper/LICENSE"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2810902BB4AF4AA29E09812F /* README.md */ = {isa = PBXFileReference; name = "README.md"; path = "../node_modules/react-native-swiper/README.md"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		799F2A37573E4092BBE70997 /* ROADMAP.md */ = {isa = PBXFileReference; name = "ROADMAP.md"; path = "../node_modules/react-native-swiper/ROADMAP.md"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		15A804563E2B4815ABE15AA4 /* index.d.ts */ = {isa = PBXFileReference; name = "index.d.ts"; path = "../node_modules/react-native-swiper/index.d.ts"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		48F96EDD05D84461BA4EE4D3 /* index.js */ = {isa = PBXFileReference; name = "index.js"; path = "../node_modules/react-native-swiper/index.js"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6DD82444737347D6BC121A91 /* index.js.flow */ = {isa = PBXFileReference; name = "index.js.flow"; path = "../node_modules/react-native-swiper/index.js.flow"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1F37CED8339C4BBF9A3AB714 /* package.json */ = {isa = PBXFileReference; name = "package.json"; path = "../node_modules/react-native-swiper/package.json"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -93,6 +117,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				5BA4A53DF3DC4A94BB6EACC7 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -115,6 +140,26 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		5BA4A53DF3DC4A94BB6EACC7 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				F9CA5CCDDB124C899E97FB71 /* .editorconfig */,
+				B7156234B19E4AE7A4DE565C /* ISSUE_TEMPLATE.md */,
+				1D14FDA61D6B4EAB980A9822 /* PULL_REQUEST_TEMPLATE.md */,
+				5C14786A72BF455D92C4B629 /* .prettierrc */,
+				6F0439BA0C9343B2AC5CF415 /* CHANGELOG.md */,
+				1D053A3F1F4A4FAB9AFDB975 /* LICENSE */,
+				2810902BB4AF4AA29E09812F /* README.md */,
+				799F2A37573E4092BBE70997 /* ROADMAP.md */,
+				15A804563E2B4815ABE15AA4 /* index.d.ts */,
+				48F96EDD05D84461BA4EE4D3 /* index.js */,
+				6DD82444737347D6BC121A91 /* index.js.flow */,
+				1F37CED8339C4BBF9A3AB714 /* package.json */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -185,6 +230,18 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				98FF9C1427C34DEFBDF45EDD /* .editorconfig in Resources */,
+				3503D6061A454A45AC027F01 /* ISSUE_TEMPLATE.md in Resources */,
+				E5F7317A67034FDF9993F8BD /* PULL_REQUEST_TEMPLATE.md in Resources */,
+				4A4E18EE262A4B189B46F622 /* .prettierrc in Resources */,
+				85762256210441608950EAFF /* CHANGELOG.md in Resources */,
+				55156A5C8F604BB989A6AA46 /* LICENSE in Resources */,
+				3B6071CDEF8B42FF87A0C7E3 /* README.md in Resources */,
+				369102306910438AA1FFB451 /* ROADMAP.md in Resources */,
+				F75428A2F12B44629059EDB7 /* index.d.ts in Resources */,
+				B78A9A9BF5A74CC29D4CDDF1 /* index.js in Resources */,
+				1A13DCECF5E04902A3138F01 /* index.js.flow in Resources */,
+				100905D0EE1C4D298B88FA9B /* package.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
