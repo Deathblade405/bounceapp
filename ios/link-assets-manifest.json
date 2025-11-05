@@ -48,6 +48,82 @@
     {
       "path": "node_modules/react-native-swiper/package.json",
       "sha1": "c26a6aae7b3bf3776009aacd97cf6d838373faba"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/build.gradle",
+      "sha1": "b2c950332133693142f9389a3e911350b336e02e"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/gradle/wrapper/gradle-wrapper.jar",
+      "sha1": "2685e1a923d4c79dd549889406c6ffa9e8661744"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/gradle/wrapper/gradle-wrapper.properties",
+      "sha1": "c344ab12f5a6f2813892022b8fde3025494bdee9"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/gradlew",
+      "sha1": "f94aa91251d39fa9e80dc626a8df2672d597f8a1"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/gradlew.bat",
+      "sha1": "f5c317cf754bba8ad745e83649e9ce7c17e2f691"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/src/main/AndroidManifest.xml",
+      "sha1": "2ed50d66b757fe2281082e9b27287e17449b23b9"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/src/main/java/com/reactnativeloaderkit/LoaderKitPackage.java",
+      "sha1": "10196e7b2581032075176b239b925acbae165a4c"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/android/src/main/java/com/reactnativeloaderkit/LoaderKitViewManager.java",
+      "sha1": "72d7b59ec36a94f0c47e1f020c533e3774a66fff"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/ios/LoaderKit-Bridging-Header.h",
+      "sha1": "cce94c9673abd783bda671a585b8132dbca833a5"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/ios/LoaderKit.xcodeproj/project.pbxproj",
+      "sha1": "5ab8214c34c954d42e137b901de3914ebca25318"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/ios/LoaderKitViewManager.m",
+      "sha1": "154a186f062f7926b1155144eee3f90953c6138e"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/ios/LoaderKitViewManager.swift",
+      "sha1": "74a6f11d838337671439456a1bc73b4ef00892ed"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/lib/commonjs/animations.js",
+      "sha1": "338ab3fb33aa6a11e5ca26894f12d73d1e9385d5"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/lib/commonjs/animations.js.map",
+      "sha1": "029f75ab9df64ccfb67c52c3c4c3ddcbebe87d8c"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/lib/commonjs/index.js.map",
+      "sha1": "8b222cd61e6c34550a3be83947b6ab701fa159c5"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/lib/typescript/animations.d.ts",
+      "sha1": "d1e2fae5be71996f545c2018eb6f0666517aa558"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/react-native-loader-kit.podspec",
+      "sha1": "10aa59ccf6f4c84fc406f8ceb636de41aece8188"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/src/animations.ts",
+      "sha1": "2f2b5ee533f23f30bdf062c7bf9265bd08af8f43"
+    },
+    {
+      "path": "node_modules/react-native-loader-kit/src/index.tsx",
+      "sha1": "8ba239c053943f3573fff068ac7c2685cc9e6caa"
     }
   ]
 }

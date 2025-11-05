@@ -140,29 +140,4 @@ export const APP_DEFAULTS: {
   usable: 'reception',
 };
 
-export const GameIcon = {
-  bowling: {
-    fileName: 'Group1.png',
-    link: require('../../assets/gameIcons/Group1.png'),
-  },
-  gokarting: {
-    fileName: 'Group2.png',
-    link: require('../../assets/gameIcons/Group2.png'),
-  },
-  archery: {
-    fileName: 'Group3.png',
-    link: require('../../assets/gameIcons/Group3.png'),
-  },
-  simulator: {
-    fileName: 'Group4.png',
-    link: require('../../assets/gameIcons/Group4.png'),
-  },
-  shooting: {
-    fileName: 'Group5.png',
-    link: require('../../assets/gameIcons/Group5.png'),
-  },
-  lazertag: {
-    fileName: 'Group6.svg',
-    link: require('../../assets/gameIcons/Group6.png'),
-  },
-};
+

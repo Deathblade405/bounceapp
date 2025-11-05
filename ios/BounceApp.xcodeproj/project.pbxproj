@@ -23,6 +23,25 @@
 		B78A9A9BF5A74CC29D4CDDF1 /* index.js in Resources */ = {isa = PBXBuildFile; fileRef = 48F96EDD05D84461BA4EE4D3 /* index.js */; };
 		1A13DCECF5E04902A3138F01 /* index.js.flow in Resources */ = {isa = PBXBuildFile; fileRef = 6DD82444737347D6BC121A91 /* index.js.flow */; };
 		100905D0EE1C4D298B88FA9B /* package.json in Resources */ = {isa = PBXBuildFile; fileRef = 1F37CED8339C4BBF9A3AB714 /* package.json */; };
+		C3AD7C45031540568E646359 /* build.gradle in Resources */ = {isa = PBXBuildFile; fileRef = 518F6C74019C4FF59CB9ABCC /* build.gradle */; };
+		BB8026E45760422A8C0D3996 /* gradle-wrapper.jar in Resources */ = {isa = PBXBuildFile; fileRef = E6925DB606CD46F0BF6075CE /* gradle-wrapper.jar */; };
+		94580509FDF44532AE028BF2 /* gradle-wrapper.properties in Resources */ = {isa = PBXBuildFile; fileRef = E13A52C2BCFB4A599432A951 /* gradle-wrapper.properties */; };
+		E7E58E9B04744361A99F2B05 /* gradlew in Resources */ = {isa = PBXBuildFile; fileRef = 45E52D967A474A1D93D16369 /* gradlew */; };
+		2C76F3ECF62C4B10B83CA8E5 /* gradlew.bat in Resources */ = {isa = PBXBuildFile; fileRef = 35DA1BA00FD3407C98354A7D /* gradlew.bat */; };
+		ACD033B9B8834FE99D121265 /* AndroidManifest.xml in Resources */ = {isa = PBXBuildFile; fileRef = A5E364BA7FF24DDB826D0ED4 /* AndroidManifest.xml */; };
+		8805D86F24774937800B6ACE /* LoaderKitPackage.java in Resources */ = {isa = PBXBuildFile; fileRef = 6C54DA0225414BA4AD711694 /* LoaderKitPackage.java */; };
+		0C358513A8EC46E4B5447B9D /* LoaderKitViewManager.java in Resources */ = {isa = PBXBuildFile; fileRef = 3389DFDFE1B84B028688679C /* LoaderKitViewManager.java */; };
+		BB009F2F2FAA47E1A0E00C0D /* LoaderKit-Bridging-Header.h in Resources */ = {isa = PBXBuildFile; fileRef = 190BC75DE5974A6096F80414 /* LoaderKit-Bridging-Header.h */; };
+		64986033DA7442219E648F12 /* project.pbxproj in Resources */ = {isa = PBXBuildFile; fileRef = 44BC955152944A3890F8DE08 /* project.pbxproj */; };
+		9E043484DB7F4B73BA7E11DC /* LoaderKitViewManager.m in Sources */ = {isa = PBXBuildFile; fileRef = D803124768DB4A5FA74C1372 /* LoaderKitViewManager.m */; };
+		3A01DD3E30FE4720861BC668 /* LoaderKitViewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F522DE5DB63435A9FFBB259 /* LoaderKitViewManager.swift */; };
+		3CCEBA60D0634540BDBE3444 /* animations.js in Resources */ = {isa = PBXBuildFile; fileRef = 9B10A2317D2A4383A9FC3B99 /* animations.js */; };
+		E37D85A76DEC482AABD34A6A /* animations.js.map in Resources */ = {isa = PBXBuildFile; fileRef = AFDDAA5A428D4020B98157FA /* animations.js.map */; };
+		65F1E67C067A4CE9A92D309E /* index.js.map in Resources */ = {isa = PBXBuildFile; fileRef = B30895D5B95C4DBC8B756A50 /* index.js.map */; };
+		C0D903191B2F43BAA62AF3C4 /* animations.d.ts in Resources */ = {isa = PBXBuildFile; fileRef = 196619F6633D466390A35502 /* animations.d.ts */; };
+		87D45E352F574313B93AC9FC /* react-native-loader-kit.podspec in Resources */ = {isa = PBXBuildFile; fileRef = 7C2D7DF1BA404E7AB41952D6 /* react-native-loader-kit.podspec */; };
+		6AA2BC91B4D34FBC9509EF43 /* animations.ts in Resources */ = {isa = PBXBuildFile; fileRef = 646EF23F19BB41D98F5E722A /* animations.ts */; };
+		23595E81396B4278A91F3A0E /* index.tsx in Resources */ = {isa = PBXBuildFile; fileRef = 2A1D66D6DC014E8C8BCA828D /* index.tsx */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -59,6 +78,25 @@
 		48F96EDD05D84461BA4EE4D3 /* index.js */ = {isa = PBXFileReference; name = "index.js"; path = "../node_modules/react-native-swiper/index.js"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 		6DD82444737347D6BC121A91 /* index.js.flow */ = {isa = PBXFileReference; name = "index.js.flow"; path = "../node_modules/react-native-swiper/index.js.flow"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 		1F37CED8339C4BBF9A3AB714 /* package.json */ = {isa = PBXFileReference; name = "package.json"; path = "../node_modules/react-native-swiper/package.json"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		518F6C74019C4FF59CB9ABCC /* build.gradle */ = {isa = PBXFileReference; name = "build.gradle"; path = "../node_modules/react-native-loader-kit/android/build.gradle"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E6925DB606CD46F0BF6075CE /* gradle-wrapper.jar */ = {isa = PBXFileReference; name = "gradle-wrapper.jar"; path = "../node_modules/react-native-loader-kit/android/gradle/wrapper/gradle-wrapper.jar"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E13A52C2BCFB4A599432A951 /* gradle-wrapper.properties */ = {isa = PBXFileReference; name = "gradle-wrapper.properties"; path = "../node_modules/react-native-loader-kit/android/gradle/wrapper/gradle-wrapper.properties"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		45E52D967A474A1D93D16369 /* gradlew */ = {isa = PBXFileReference; name = "gradlew"; path = "../node_modules/react-native-loader-kit/android/gradlew"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		35DA1BA00FD3407C98354A7D /* gradlew.bat */ = {isa = PBXFileReference; name = "gradlew.bat"; path = "../node_modules/react-native-loader-kit/android/gradlew.bat"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A5E364BA7FF24DDB826D0ED4 /* AndroidManifest.xml */ = {isa = PBXFileReference; name = "AndroidManifest.xml"; path = "../node_modules/react-native-loader-kit/android/src/main/AndroidManifest.xml"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6C54DA0225414BA4AD711694 /* LoaderKitPackage.java */ = {isa = PBXFileReference; name = "LoaderKitPackage.java"; path = "../node_modules/react-native-loader-kit/android/src/main/java/com/reactnativeloaderkit/LoaderKitPackage.java"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3389DFDFE1B84B028688679C /* LoaderKitViewManager.java */ = {isa = PBXFileReference; name = "LoaderKitViewManager.java"; path = "../node_modules/react-native-loader-kit/android/src/main/java/com/reactnativeloaderkit/LoaderKitViewManager.java"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		190BC75DE5974A6096F80414 /* LoaderKit-Bridging-Header.h */ = {isa = PBXFileReference; name = "LoaderKit-Bridging-Header.h"; path = "../node_modules/react-native-loader-kit/ios/LoaderKit-Bridging-Header.h"; sourceTree = "<group>"; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; explicitFileType = undefined; includeInIndex = 0; };
+		44BC955152944A3890F8DE08 /* project.pbxproj */ = {isa = PBXFileReference; name = "project.pbxproj"; path = "../node_modules/react-native-loader-kit/ios/LoaderKit.xcodeproj/project.pbxproj"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D803124768DB4A5FA74C1372 /* LoaderKitViewManager.m */ = {isa = PBXFileReference; name = "LoaderKitViewManager.m"; path = "../node_modules/react-native-loader-kit/ios/LoaderKitViewManager.m"; sourceTree = "<group>"; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; explicitFileType = undefined; includeInIndex = 0; };
+		6F522DE5DB63435A9FFBB259 /* LoaderKitViewManager.swift */ = {isa = PBXFileReference; name = "LoaderKitViewManager.swift"; path = "../node_modules/react-native-loader-kit/ios/LoaderKitViewManager.swift"; sourceTree = "<group>"; fileEncoding = 4; lastKnownFileType = sourcecode.swift; explicitFileType = undefined; includeInIndex = 0; };
+		9B10A2317D2A4383A9FC3B99 /* animations.js */ = {isa = PBXFileReference; name = "animations.js"; path = "../node_modules/react-native-loader-kit/lib/commonjs/animations.js"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		AFDDAA5A428D4020B98157FA /* animations.js.map */ = {isa = PBXFileReference; name = "animations.js.map"; path = "../node_modules/react-native-loader-kit/lib/commonjs/animations.js.map"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B30895D5B95C4DBC8B756A50 /* index.js.map */ = {isa = PBXFileReference; name = "index.js.map"; path = "../node_modules/react-native-loader-kit/lib/commonjs/index.js.map"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		196619F6633D466390A35502 /* animations.d.ts */ = {isa = PBXFileReference; name = "animations.d.ts"; path = "../node_modules/react-native-loader-kit/lib/typescript/animations.d.ts"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7C2D7DF1BA404E7AB41952D6 /* react-native-loader-kit.podspec */ = {isa = PBXFileReference; name = "react-native-loader-kit.podspec"; path = "../node_modules/react-native-loader-kit/react-native-loader-kit.podspec"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		646EF23F19BB41D98F5E722A /* animations.ts */ = {isa = PBXFileReference; name = "animations.ts"; path = "../node_modules/react-native-loader-kit/src/animations.ts"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2A1D66D6DC014E8C8BCA828D /* index.tsx */ = {isa = PBXFileReference; name = "index.tsx"; path = "../node_modules/react-native-loader-kit/src/index.tsx"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -156,6 +194,25 @@
 				48F96EDD05D84461BA4EE4D3 /* index.js */,
 				6DD82444737347D6BC121A91 /* index.js.flow */,
 				1F37CED8339C4BBF9A3AB714 /* package.json */,
+				518F6C74019C4FF59CB9ABCC /* build.gradle */,
+				E6925DB606CD46F0BF6075CE /* gradle-wrapper.jar */,
+				E13A52C2BCFB4A599432A951 /* gradle-wrapper.properties */,
+				45E52D967A474A1D93D16369 /* gradlew */,
+				35DA1BA00FD3407C98354A7D /* gradlew.bat */,
+				A5E364BA7FF24DDB826D0ED4 /* AndroidManifest.xml */,
+				6C54DA0225414BA4AD711694 /* LoaderKitPackage.java */,
+				3389DFDFE1B84B028688679C /* LoaderKitViewManager.java */,
+				190BC75DE5974A6096F80414 /* LoaderKit-Bridging-Header.h */,
+				44BC955152944A3890F8DE08 /* project.pbxproj */,
+				D803124768DB4A5FA74C1372 /* LoaderKitViewManager.m */,
+				6F522DE5DB63435A9FFBB259 /* LoaderKitViewManager.swift */,
+				9B10A2317D2A4383A9FC3B99 /* animations.js */,
+				AFDDAA5A428D4020B98157FA /* animations.js.map */,
+				B30895D5B95C4DBC8B756A50 /* index.js.map */,
+				196619F6633D466390A35502 /* animations.d.ts */,
+				7C2D7DF1BA404E7AB41952D6 /* react-native-loader-kit.podspec */,
+				646EF23F19BB41D98F5E722A /* animations.ts */,
+				2A1D66D6DC014E8C8BCA828D /* index.tsx */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
@@ -242,6 +299,25 @@
 				B78A9A9BF5A74CC29D4CDDF1 /* index.js in Resources */,
 				1A13DCECF5E04902A3138F01 /* index.js.flow in Resources */,
 				100905D0EE1C4D298B88FA9B /* package.json in Resources */,
+				C3AD7C45031540568E646359 /* build.gradle in Resources */,
+				BB8026E45760422A8C0D3996 /* gradle-wrapper.jar in Resources */,
+				94580509FDF44532AE028BF2 /* gradle-wrapper.properties in Resources */,
+				E7E58E9B04744361A99F2B05 /* gradlew in Resources */,
+				2C76F3ECF62C4B10B83CA8E5 /* gradlew.bat in Resources */,
+				ACD033B9B8834FE99D121265 /* AndroidManifest.xml in Resources */,
+				8805D86F24774937800B6ACE /* LoaderKitPackage.java in Resources */,
+				0C358513A8EC46E4B5447B9D /* LoaderKitViewManager.java in Resources */,
+				BB009F2F2FAA47E1A0E00C0D /* LoaderKit-Bridging-Header.h in Resources */,
+				64986033DA7442219E648F12 /* project.pbxproj in Resources */,
+				9E043484DB7F4B73BA7E11DC /* LoaderKitViewManager.m in Sources */,
+				3A01DD3E30FE4720861BC668 /* LoaderKitViewManager.swift in Sources */,
+				3CCEBA60D0634540BDBE3444 /* animations.js in Resources */,
+				E37D85A76DEC482AABD34A6A /* animations.js.map in Resources */,
+				65F1E67C067A4CE9A92D309E /* index.js.map in Resources */,
+				C0D903191B2F43BAA62AF3C4 /* animations.d.ts in Resources */,
+				87D45E352F574313B93AC9FC /* react-native-loader-kit.podspec in Resources */,
+				6AA2BC91B4D34FBC9509EF43 /* animations.ts in Resources */,
+				23595E81396B4278A91F3A0E /* index.tsx in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

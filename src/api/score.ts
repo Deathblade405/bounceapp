@@ -10,6 +10,7 @@ import {
   UPDATE_SCORE,
   UPDATE_TAG,
 } from './url_config';
+import { CustomURLSearchParams } from './UrlConfig';
 
 export const convertScoreToTime = (score: number): { minutes: number; seconds: number; milliseconds: number; } => {
   const totalSeconds = (score / 300) * 540;
@@ -62,7 +63,7 @@ export const getScore = async (
   },
 ) => {
   try {
-    const params = new URLSearchParams();
+    const params = new CustomURLSearchParams();
     if (data.gameId) {
       params.set('game_id', data.gameId.toUpperCase());
     }
@@ -94,7 +95,7 @@ export const getBestScores = async (
   playerId: string,
 ) => {
   try {
-    const url = new URLSearchParams();
+    const url = new CustomURLSearchParams();
     url.set('player_id', playerId);
     const response = await axios.get(
       EVENT_END_POINT + GET_BEST_SCORES + '?' + url.toString(),
@@ -150,7 +151,7 @@ export const changeScore = async (
   const formattedTime = `${minutes}:${seconds}:${milliseconds}`;
 
   try {
-    const url = new URLSearchParams();
+    const url = new CustomURLSearchParams();
     url.set('new_score_time', formattedTime);
     url.set('scoreId', score.scoreId.toString());
 
@@ -170,7 +171,7 @@ export const editTag = async (
   info: {userId: number; gamerTag: any},
 ) => {
   try {
-    const url = new URLSearchParams();
+    const url = new CustomURLSearchParams();
     url.set('new_gamertag', info.gamerTag.toString());
     url.set('userId', info.userId.toString());
     const response = await axios.put(PATH_LOCO + UPDATE_TAG + '?' + url.toString());

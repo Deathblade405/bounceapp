@@ -9,6 +9,7 @@ import {
   PATH_LOCO,
 } from './url_config';
 import {dateAndTime} from '../utils/dateAndTime';
+import { CustomURLSearchParams } from './UrlConfig';
 const convertToYYYYDDMM = (date: string): string => {
   const parts = date.split('-'); // Split by '-'
   if (parts.length !== 3) return ''; // Return empty if format is incorrect
@@ -28,17 +29,16 @@ export const createPlayer = async (
   },
 ) => {
   try {
-    const url = new URLSearchParams();
-    url.set('needsTkt', 'true');
     console.log({
       ...user,
       dob: convertToYYYYDDMM(user.dob),
       phone_number: user.phoneNumber,
       gamerTag: user.gamer_tag,
+      avatarIndex: 2,
     });
-    console.log(PATH_LOCO + '/registerCustomer' + '?' + url.toString());
+    console.log(PATH_LOCO + '/registerCustomer' + `?needsTkt=true`);
     const response = await axios.post(
-      PATH_LOCO + '/registerCustomer' + '?' + url.toString(),
+      PATH_LOCO + '/registerCustomer' + + `?needsTkt=true`,
       {
         ...user,
         dob: convertToYYYYDDMM(user.dob),
@@ -63,7 +63,7 @@ export const getPreviousRegistrations = async (
   },
 ) => {
   try {
-    const urlParams = new URLSearchParams();
+    const urlParams = new CustomURLSearchParams();
     urlParams.set('start_date', dateAndTime(data.startDate));
     urlParams.set('end_date', dateAndTime(data.endDate));
     const response = await axios.get(
@@ -81,7 +81,7 @@ export const findPlayerUsingPhone = async (
   phoneNumber: string,
 ) => {
   try {
-    const url = new URLSearchParams();
+    const url = new CustomURLSearchParams();
     url.set('mob', phoneNumber);
     const response = await axios.get(
       EVENT_END_POINT + GET_PLAYER_WITH_PHONE + '?' + url.toString(),
@@ -98,7 +98,7 @@ export const findPlayerUsingPlayerId = async (
   id: string,
 ) => {
   try {
-    const url = new URLSearchParams();
+    const url = new CustomURLSearchParams();
     url.set('id', id);
     const response = await axios.get(
       EVENT_END_POINT + GET_PLAYER_WITH_ID + '?' + url.toString(),
@@ -115,7 +115,7 @@ export const findUserWithPhone = async (
   phoneNumber: string,
 ) => {
   try {
-    const url = new URLSearchParams();
+    const url = new CustomURLSearchParams();
     url.set('phoneNumber', phoneNumber);
     const response = await axios.get(
       PATH_LOCO + GET_BY_PHONE + '?' + url.toString(),

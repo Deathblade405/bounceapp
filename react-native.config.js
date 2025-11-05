@@ -5,6 +5,7 @@ module.exports = {
   },
   assets: [
     './node_modules/react-native-swiper',
+    './node_modules/react-native-loader-kit'
 
   ],
 };

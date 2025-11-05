@@ -6,6 +6,7 @@ import {
   GET_TICKET_COUNT_TODAY,
   GET_TICKETS,
 } from './url_config';
+import { CustomURLSearchParams } from './UrlConfig';
 
 export const getPreviousTickets = async (
   onAccept: (response: AxiosResponse) => void,
@@ -16,7 +17,7 @@ export const getPreviousTickets = async (
   },
 ) => {
   try {
-    const urlParams = new URLSearchParams();
+    const urlParams = new CustomURLSearchParams();
     urlParams.set('start_date', dateAndTime(data.startDate));
     urlParams.set('end_date', dateAndTime(data.endDate));
     const response = await axios.get(
